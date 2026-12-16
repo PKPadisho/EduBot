@@ -99,4 +99,3 @@ The app was tested manually on an Android Studio emulator (Pixel 7) with written
 
 ---
 
-## Academic context
